@@ -2,12 +2,11 @@
 
 Name:		perl-%{upstream_name}
 Version:	1.6.8
-Release:	1
-
+Release:	2
 Summary:	IMAP-Admin Perl module
 License:	GPL+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}/
+Url:		https://metacpan.org/dist/IMAP-Admin
 Source0:	http://www.cpan.org/modules/by-module/IMAP/%{upstream_name}-%{version}.tar.gz
 
 BuildRequires:	make
